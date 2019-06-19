@@ -1,21 +1,21 @@
 [**Home**](Home)
 
 **Enrollment**
-- [Configuration](Enrollment:-Configuration)
-- [Data Guidelines](Enrollment:-Data-Guidelines)
+- [Configuration](https://github.com/RhoInc/dashboard-charts/wiki/Enrollment:-Configuration)
+- [Data Guidelines](https://github.com/RhoInc/dashboard-charts/wiki/Enrollment:-Data-Guidelines)
 
 **Visit Completion**
-- [Configuration](Visit-Completion:-Configuration)
-- [Data Guidelines](Visit-Completion:-Data-Guidelines)
+- [Configuration](https://github.com/RhoInc/dashboard-charts/wiki/Visit-Completion:-Configuration)
+- [Data Guidelines](https://github.com/RhoInc/dashboard-charts/wiki/Visit-Completion:-Data-Guidelines)
 
 **Queries**
-- [Configuration](Queries:-Configuration)
-- [Data Guidelines](Queries:-Data-Guidelines)
+- [Configuration](https://github.com/RhoInc/dashboard-charts/wiki/Queries:-Configuration)
+- [Data Guidelines](https://github.com/RhoInc/dashboard-charts/wiki/Queries:-Data-Guidelines)
 
 **Enrollment Over Time**
-- [Configuration](Enrollment-Over-Time:-Configuration)
-- [Data Guidelines](Enrollment-Over-Time:-Data-Guidelines)
+- [Configuration](https://github.com/RhoInc/dashboard-charts/wiki/Enrollment-Over-Time:-Configuration)
+- [Data Guidelines](https://github.com/RhoInc/dashboard-charts/wiki/Enrollment-Over-Time:-Data-Guidelines)
 
 **Forms**
-- [Configuration](Forms:-Configuration)
-- [Data Guidelines](Forms:-Data-Guidelines)
+- [Configuration](https://github.com/RhoInc/dashboard-charts/wiki/Forms:-Configuration)
+- [Data Guidelines](https://github.com/RhoInc/dashboard-charts/wiki/Forms:-Data-Guidelines)
