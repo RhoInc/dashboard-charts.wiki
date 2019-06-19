@@ -1,5 +1,3 @@
-# Configuration
-
 The most straightforward way to customize forms chart is by using a configuration object whose properties describe the behavior and appearance of the chart. Since the forms chart is a Webcharts `chart` object, many default Webcharts settings are set in the [defaultSettings.js file](https://github.com/RhoInc/the forms chart/blob/master/src/defaultSettings.js) as [described below](#webcharts-settings). Refer to the [Webcharts documentation](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) for more details on these settings.
 
 In addition to the standard Webcharts settings several custom settings not available in the base Webcharts library have been added to the forms chart to facilitate data mapping and other custom functionality. These custom settings are described in detail below. All defaults can be overwritten by users.
@@ -7,65 +5,91 @@ In addition to the standard Webcharts settings several custom settings not avail
 # Renderer-specific settings
 The sections below describe each forms setting as of version 0.1.0.
 
-## settings.site_name
+## settings.site_col
 `string`
 
-site variable name
+variable: site
 
-**default:** `"site_name"`
+**default:** `"site"`
 
 
 
-## settings.form_status
+## settings.status_col
 `string`
 
-form status variable name
+variable: form status
 
-**default:** `"form_status"`
+**default:** `"status"`
 
 
 
-## settings.y_toggle
-`boolean`
+## settings.status_order_col
+`string`
 
-allows for toggling between 'N' and '%' for the Y axis
+variable: form status order
 
-**default:** `true`
+**default:** `"status_order"`
+
+
+
+## settings.status_color_col
+`string`
+
+variable: form status color
+
+**default:** `"status_color"`
+
+
+
 
 # Webcharts settings
 The object below contains each Webcharts setting as of version 0.1.0.
 
 ```
 {
-    resizable: false,
-    width: 350,
-    height: 500,
-
-    y: {
-        type: 'linear',
-        behavior: 'firstfilter'
+    "x": {
+        "column": null,
+        "type": "ordinal",
+        "label": ""
     },
-    x: {
-        column: null, // set in syncSettings
-        type: 'ordinal',
-        label: ''
-        //      "domain": ["Boston", "MUSC", "UCLA", "Pittsburgh", "Houston", "Michigan", "HSS", "Georgetown"]
+    "y": {
+        "type": "linear",
+        "behavior": "firstfilter"
     },
-    marks: [
+    "marks": [
         {
-            arrange: 'stacked',
-            split: null, // set in syncSettings
-            type: 'bar',
-            per: [], // set in syncSettings
-            summarizeY: 'percent',
-            tooltip: '$y'
+            "arrange": "stacked",
+            "split": null,
+            "type": "bar",
+            "per": [],
+            "summarizeY": "percent",
+            "tooltip": "$y"
         }
     ],
-    color_by: null, // set in syncSettings
-    colors: ['rgb(102,194,165)', '#fecc5c', '#e34a33'],
-    legend: {
-        label: '',
-        order: ['Received', 'Outstanding <= 90 days', 'Outstanding > 90 days']
+    "color_by": null,
+    "color_dom": [
+        "Received",
+        "Outstanding <= 90 days",
+        "Outstanding > 90 days"
+    ],
+    "colors": [
+        "#66c2a5",
+        "#fecc5c",
+        "#e34a33"
+    ],
+    "legend": {
+        "label": "",
+        "order": [
+            "Received",
+            "Outstanding <= 90 days",
+            "Outstanding > 90 days"
+        ]
+    },
+    "resizable": false,
+    "width": 500,
+    "height": 350,
+    "margin": {
+        "left": 50
     }
 }
 ```
