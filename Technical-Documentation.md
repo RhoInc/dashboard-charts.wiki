@@ -16,4 +16,4 @@ By moving the mouse cursor over the graph, it will display the exact date. Hover
 * Confirm that by default the Site filter displays data for all sites.
 * Confirm that Site filter only shows data from a single site.
 * Confirm that hover displays date at the bottom of the graph. 
-* Confirms that hover indicates y-axis values in the legend below the graph.
+* Confirm that hover indicates y-axis values in the legend below the graph.
