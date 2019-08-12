@@ -9,8 +9,8 @@
 - [Data Guidelines](https://github.com/RhoInc/dashboard-charts/wiki/Accrual-over-Time:-Data-Guidelines)
 
 **Accrual over Time (derived)**
-- [Configuration](https://github.com/RhoInc/dashboard-charts/wiki/Accrual-over-Time-(derived):-Configuration)
-- [Data Guidelines](https://github.com/RhoInc/dashboard-charts/wiki/Accrual-over-Time-(derived):-Data Guidelines)
+- [Configuration](https://github.com/RhoInc/dashboard-charts/wiki/Accrual-over-Time-%28derived%29:-Configuration)
+- [Data Guidelines](https://github.com/RhoInc/dashboard-charts/wiki/Accrual-over-Time-%28derived%29:-Data Guidelines)
 
 **Visit Completion**
 - [Configuration](https://github.com/RhoInc/dashboard-charts/wiki/Visit-Completion:-Configuration)
