@@ -27,24 +27,6 @@ the first few records of the [test dataset](https://raw.githubusercontent.com/Rh
 
 | category | category_abbreviation | category_info | subjid | population | population_order | population_color | population_superset | date |
 |:---------|:----------------------|:--------------|:-------|:-----------|:-----------------|:-----------------|:--------------------|:-----|
-|Clinical Site 01|Site 01|Clinical Site 01
- - Activation date: 2015-01-01
- - Accrual: 26 participants
- - Target: 30 participants
- - Accrued of target: 87%
- - Accrual rate: 2.2 participants/month
- - Target rate: 2.5 participants/month|01-001|Screened|1|#a6bddb||2015-05-21|
-|Clinical Site 01|Site 01|Clinical Site 01
- - Activation date: 2015-01-01
- - Accrual: 26 participants
- - Target: 30 participants
- - Accrued of target: 87%
- - Accrual rate: 2.2 participants/month
- - Target rate: 2.5 participants/month|01-002|Screened|1|#a6bddb||2015-05-30|
-|Clinical Site 01|Site 01|Clinical Site 01
- - Activation date: 2015-01-01
- - Accrual: 26 participants
- - Target: 30 participants
- - Accrued of target: 87%
- - Accrual rate: 2.2 participants/month
- - Target rate: 2.5 participants/month|01-003|Screened|1|#a6bddb||2015-08-13|
+|Clinical Site 01|Site 01|Clinical Site 01|01-001|Screened|1|#a6bddb||2015-05-21|
+|Clinical Site 01|Site 01|Clinical Site 01|01-002|Screened|1|#a6bddb||2015-05-30|
+|Clinical Site 01|Site 01|Clinical Site 01|01-003|Screened|1|#a6bddb||2015-08-13|
