@@ -1,4 +1,4 @@
-The Visit Completion chart accepts [JSON](https://en.wikipedia.org/wiki/JSON) data of the format returned by [`d3.csv()`](https://github.com/d3/d3-3.x-api-reference/blob/master/CSV.md). It plots the number of participants by vist and visit status.
+The Visit Completion chart accepts [JSON](https://en.wikipedia.org/wiki/JSON) data of the format returned by [`d3.csv()`](https://github.com/d3/d3-3.x-api-reference/blob/master/CSV.md). It plots the number of participants by visit and visit status.
 
 ## Data structure
 one record per participant per visit
@@ -16,7 +16,7 @@ required and optional variables:
 |**status_color_col**|status_color|string|visit status color||
 
 ## Example data
-the first few records of the [test dataset](https://github.com/RhoInc/data-library/blob/master/data/clinical-trials/data-cleaning/dashboard-visit-completion.csv:
+the first few records of the [test dataset](https://github.com/RhoInc/data-library/blob/master/data/clinical-trials/data-cleaning/dashboard-visit-completion.csv):
 
 | site | visit | visit_order | status | status_order | status_color |
 |:-----|:------|:------------|:-------|:-------------|:-------------|
